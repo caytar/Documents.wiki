@@ -34,4 +34,15 @@ Aşağıdaki komut ile de aktif olarak kullandığınız ortamdaki uygulama/pake
 
 
 
+# 3. Pip ile eksik olan paketleri kurmak
+Conda ile kuramadığınız paketleri pip ile kurabilirsiniz. İleriki projelerde mongodb kullanmayı düşündüğüm için _mongoengine_ adlı paketi aşağıdaki komut ile yükleyebilirsiniz :
+
+`pip install djangorestframework`
+
+
+Bir de djangorestframework'ü kuruyoruz :
+
+`pip install djangorestframework`
+
+
 
