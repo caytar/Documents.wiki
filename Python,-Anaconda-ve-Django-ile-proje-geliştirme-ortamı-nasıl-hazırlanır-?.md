@@ -12,3 +12,9 @@
 komutu sonrasında tekrar yüklemeye çalışın. Ben anaconda3 dizinine yükledim. Sonra burayı PATH'e ekledim (ev dizini altındaki .bashrc dosyasının sonuna bir satır ekleniyor) :
 
 `echo "export PATH=/home/aaa/anaconda3/bin:\$PATH" >> .bashrc`
+
+# 2. Conda ile ortam (_environment_) hazırlama
+Conda ile birçok uygulama ve kütüphanenin versiyonları arasında geçiş yapmak mümkün olmaktadır. Aşağıdaki komut ile _env_blog_ adında en son versiyonları içeren bir ortam oluşturun önce :
+
+`conda create -n env_blog python django mongodb redis sqlite` 
+
