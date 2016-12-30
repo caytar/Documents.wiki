@@ -16,7 +16,7 @@ komutu sonrasında tekrar yüklemeye çalışın. Ben anaconda3 dizinine yükled
 # 2. Conda ile ortam (_environment_) hazırlama
 Conda ile birçok uygulama ve kütüphanenin versiyonları arasında geçiş yapmak mümkün olmaktadır. Aşağıdaki komut ile _env_blog_ adında en son versiyonları içeren bir ortam oluşturun önce :
 
-`conda create -n env_blog python django mongodb redis sqlite` 
+`conda create -n yczf_blog python django redis sqlite` 
 
 Aşağıdaki komut ile oluşturduğunuz ortamları listeleyebilirsiniz :
 
@@ -25,7 +25,7 @@ Aşağıdaki komut ile oluşturduğunuz ortamları listeleyebilirsiniz :
 
 Aşağıdaki komut ile daha önce oluşturduğunuz bir ortamı aktifleştirebilirsiniz :
 
-`source activate env_blog`
+`source activate yczf_blog`
 
 
 Aşağıdaki komut ile de aktif olarak kullandığınız ortamdaki uygulama/paketlerin versiyonlarını listeleyebilirsiniz :
