@@ -11,4 +11,4 @@
 
 komutu sonrasında tekrar yüklemeye çalışın. Ben anaconda3 dizinine yükledim. Sonra burayı PATH'e ekledim (ev dizini altındaki .bashrc dosyasının sonuna bir satır ekleniyor) :
 
-`echo "export PATH=/home/aaa/anaconda3/bin:$PATH" >> .bashrc`
+`echo "export PATH=/home/aaa/anaconda3/bin:\$PATH" >> .bashrc`
