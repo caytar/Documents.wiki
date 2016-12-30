@@ -1,8 +1,12 @@
 Öncelikle çalışma bilgisayarınıza Ubuntu tabanlı bir Linux dağıtımını seçminiz ileride işinizi kolaylaştıracağından Ubuntu LTS tabanlı bir dağıtım tavsiye ediyorum. Ben Linux Mint 18.1 kullanıyorum. Python bende kurulu olduğu için doğrudan Anaconda kurulumuna başladım ama sizde bulunmuyorsa _Synaptic_ veya _apt-get install_ ile _python 3_ kurabilirsiniz.
 
-1. Anaconda kurulumu
-https://www.continuum.io/downloads adresinden kurulum dosyasını indirin. Daha sonra bir terminal açıp dosyayı indirdiğiniz yerde aşağıdaki komutu çalıştırabilirsiniz (normal kullanıcı olarak çalıştırın) :
+# 1. Anaconda kurulumu
+[https://www.continuum.io/downloads](https://www.continuum.io/downloads) adresinden kurulum dosyasını indirin. Daha sonra bir terminal açıp dosyayı indirdiğiniz yerde aşağıdaki komutu çalıştırabilirsiniz (normal kullanıcı olarak çalıştırın) :
+
 `./Anaconda3-4.2.0-Linux-x86_64.sh`
-ÇAlıştırılabilir bir dosya değilse, yani hata aldıysanız :
+
+Çalıştırılabilir bir dosya değilse, yani hata aldıysanız :
+
 `chmod 755 Anaconda3-4.2.0-Linux-x86_64.sh`
+
 komutu sonrasında tekrar yüklemeye çalışın.
