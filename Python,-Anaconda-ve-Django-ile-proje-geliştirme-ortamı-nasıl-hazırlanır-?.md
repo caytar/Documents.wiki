@@ -18,3 +18,20 @@ Conda ile birçok uygulama ve kütüphanenin versiyonları arasında geçiş yap
 
 `conda create -n env_blog python django mongodb redis sqlite` 
 
+Aşağıdaki komut ile oluşturduğunuz ortamları listeleyebilirsiniz :
+
+`conda info --envs`
+
+
+Aşağıdaki komut ile daha önce oluşturduğunuz bir ortamı aktifleştirebilirsiniz :
+
+`source activate env_blog`
+
+
+Aşağıdaki komut ile de aktif olarak kullandığınız ortamdaki uygulama/paketlerin versiyonlarını listeleyebilirsiniz :
+
+`conda list`
+
+
+
+
