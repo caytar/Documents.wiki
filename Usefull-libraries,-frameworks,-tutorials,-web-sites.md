@@ -12,3 +12,6 @@
 
 [https://anaconda.org/] : powerful collaboration and package management for open source and private projects
 
+[https://github.com/openai/gym] : toolkit for developing and comparing reinforcement learning algorithms
+
+
