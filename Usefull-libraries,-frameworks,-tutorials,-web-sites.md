@@ -8,4 +8,7 @@
 
 [https://www.tensorflow.org/] : open-source software library for Machine Intelligence
 
+[https://www.stavros.io/tutorials/python/] : learn python in 10 minutes
+
+[https://anaconda.org/] : powerful collaboration and package management for open source and private projects
 
