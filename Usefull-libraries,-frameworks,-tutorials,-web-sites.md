@@ -14,4 +14,8 @@
 
 [https://github.com/openai/gym] : toolkit for developing and comparing reinforcement learning algorithms
 
+[https://www.youtube.com/watch?v=KdPf-pNK1s0&list=PLEsfXFp6DpzQSEMN5PXvEWuD2gEWVngCZ] : Django 1.10 video tutorial
+
+[https://www.youtube.com/channel/UCWN3xxRkmTPmbKwht9FuE5A] : Siraj Raval
+
 
