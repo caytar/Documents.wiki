@@ -18,4 +18,5 @@
 
 [https://www.youtube.com/channel/UCWN3xxRkmTPmbKwht9FuE5A] : Siraj Raval
 
+[https://code.djangoproject.com/wiki/Tutorials] : django tutorials
 
