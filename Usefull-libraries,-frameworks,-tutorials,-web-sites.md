@@ -20,3 +20,5 @@
 
 [https://code.djangoproject.com/wiki/Tutorials] : django tutorials
 
+[https://www.webforefront.com/django/createreusabledjangotemplates.html] : create reusable django templates
+
