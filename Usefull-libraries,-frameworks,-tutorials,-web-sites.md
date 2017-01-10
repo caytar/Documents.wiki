@@ -22,3 +22,5 @@
 
 [https://www.webforefront.com/django/createreusabledjangotemplates.html] : create reusable django templates
 
+[https://ai100.stanford.edu/sites/default/files/ai_100_report_0831fnl.pdf] : AI and life in 2030
+
