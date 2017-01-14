@@ -25,3 +25,5 @@
 [https://ai100.stanford.edu/sites/default/files/ai_100_report_0831fnl.pdf] : AI and life in 2030
 
 [http://www.deeplearningbook.org/] : a textbook for deep learning and machine learning 
+
+[https://djangopackages.org/] : a directory of reusable apps, sites, tools, and more for your django projects
