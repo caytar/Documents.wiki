@@ -27,3 +27,5 @@
 [http://www.deeplearningbook.org/] : a textbook for deep learning and machine learning 
 
 [https://djangopackages.org/] : a directory of reusable apps, sites, tools, and more for your django projects
+
+[https://github.com/rsercano/mongoclient] : mongodb management tool 
