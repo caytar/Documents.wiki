@@ -29,3 +29,6 @@
 [https://djangopackages.org/] : a directory of reusable apps, sites, tools, and more for your django projects
 
 [https://github.com/rsercano/mongoclient] : mongodb management tool 
+
+[http://intercoolerjs.org/] : simple ajax and javascript framework
+
