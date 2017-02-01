@@ -33,3 +33,6 @@
 [http://intercoolerjs.org/] : simple ajax and javascript framework
 
 [https://django-crispy-forms.readthedocs.io] : Django application which lets you create beautiful forms
+
+[https://pythontips.com/2016/07/11/400-free-resources-for-devops-sysadmins/#more-870] : free resources for open source projects
+
