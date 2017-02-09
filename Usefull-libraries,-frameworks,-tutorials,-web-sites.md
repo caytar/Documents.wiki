@@ -34,5 +34,8 @@
 
 [https://django-crispy-forms.readthedocs.io] : Django application which lets you create beautiful forms
 
+[http://websitepicks.blogspot.com.tr/] : Useful web sites about python, django and linux.
+
+
 [https://pythontips.com/2016/07/11/400-free-resources-for-devops-sysadmins/#more-870] : free resources for open source projects
 
