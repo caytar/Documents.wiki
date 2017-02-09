@@ -36,6 +36,7 @@
 
 [http://websitepicks.blogspot.com.tr/] : Useful web sites about python, django and linux.
 
+[http://fullstackwebdeveloper2017.blogspot.com.tr/] : Become a web developer with open source and open posts. Linux, python, django, twitter bootstrap, sqlite etc.
 
 [https://pythontips.com/2016/07/11/400-free-resources-for-devops-sysadmins/#more-870] : free resources for open source projects
 
