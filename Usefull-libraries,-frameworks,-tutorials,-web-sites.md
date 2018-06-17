@@ -1,4 +1,4 @@
-[https://www.kaggle.com/] : your home for data science
+https://www.kaggle.com/ : your home for data science
 
 [https://d3js.org/] : javaScript library for manipulating documents based on data
 
